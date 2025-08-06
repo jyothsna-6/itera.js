@@ -1,0 +1,5 @@
+function reversearray(arr) {
+    return arr.reverse();
+}
+ // example:
+   console.log(reversearray([1,2,3,4]));

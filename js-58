@@ -1,0 +1,9 @@
+let number = 24;
+let i = 1;
+console.log('factors of ${number} are:');
+while  (i<=number) {
+     if (number %i==0) {
+     console.log(i);
+}
+     i++; 
+}

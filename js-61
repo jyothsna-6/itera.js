@@ -1,0 +1,17 @@
+let numbers = []; // Array to store 5 numbers
+let evenNumbers = []; // Array to store even numbers
+
+for (let i = 0; i < 5; i++) {
+    let num = parseInt("Enter number " + (i + 1) + ":");
+    numbers.push(num);
+
+    // Check if number is even
+    if (num % 2 === 0) {
+        evenNumbers.push(num);
+    }
+}
+
+console.log("Even numbers are:");
+for (let i = 0; i < evenNumbers.length; i++) {
+    console.log(evenNumbers[i]);
+}

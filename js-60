@@ -1,0 +1,12 @@
+let numbers = [];
+
+for (let i = 0; i <= 5; i++) {
+}
+
+// Now print only even numbers
+console.log("Even numbers:");
+for (let i = 0; i < numbers.length-1; i++) {
+    if (numbers[i] % 2 === 0) {
+        console.log(numbers[i]);
+    }
+}

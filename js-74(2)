@@ -1,0 +1,5 @@
+function sumarray(arr) {
+    return arr.reduce((total,current)=>total+current,0);
+}
+//example:
+   console.log(sumarry([10,20,30]));
